@@ -4,11 +4,10 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import pages.WebSocketPage;
 
-import static com.codeborne.selenide.Condition.*;
+import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selectors.byText;
 import static com.codeborne.selenide.Selenide.*;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import static pages.WebSocketPage.*;
 
 public class WebTests {
 
@@ -45,4 +44,6 @@ public class WebTests {
         manager.waitUntilConnected();
         assertTrue(manager.isConnected());
     }
+
+
 }
