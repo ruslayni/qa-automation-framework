@@ -35,7 +35,7 @@ public class WebTests {
 
         $(byText("Monthly Balance")).shouldBe(visible);
     }
-//Test using page object
+//Test using page object AOAOAO
     @Test
     public void shouldConnectToWebsocket(){
         manager.openPage();
